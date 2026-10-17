@@ -69,18 +69,10 @@
       }
 
       {
-        # Escape terminal mode using ESC
         key = "<esc>";
         mode = "t";
         action = "<C-\\><C-n>";
         noremap = false;
-      }
-
-      {
-        key = "<leader>d";
-        mode = "";
-        action = "";
-        desc = "Debugger";
       }
 
       {

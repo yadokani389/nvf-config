@@ -101,31 +101,18 @@
       '';
     };
 
-    debugger = {
-      nvim-dap = {
-        enable = true;
-        ui.enable = true;
-      };
-    };
-
     languages = {
       enableFormat = true;
       enableTreesitter = true;
-      enableExtraDiagnostics = true;
-      enableDAP = true;
 
       bash.enable = true;
       clang.enable = true;
       css.enable = true;
       go.enable = true;
-      haskell.extensions.haskell-tools.enable = true;
       html.enable = true;
-      java.enable = true;
       json.enable = true;
-      kotlin.enable = true;
       markdown = {
         enable = true;
-        extraDiagnostics.enable = false;
         extensions = {
           render-markdown-nvim.enable = true;
         };
@@ -137,7 +124,6 @@
       python.enable = true;
       rust.enable = true;
       sql.enable = true;
-      svelte.enable = true;
       toml.enable = true;
       tsx.enable = true;
       typescript.enable = true;
@@ -182,9 +168,6 @@
       };
       "wilder.nvim" = {
         package = pkgs.vimPlugins.wilder-nvim;
-      };
-      "CopilotChat.nvim" = {
-        package = pkgs.vimPlugins.CopilotChat-nvim;
       };
     };
   };

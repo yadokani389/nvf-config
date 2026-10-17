@@ -52,16 +52,13 @@
           ...
         }:
         let
-          nurPkgs = inputs.nur-yadokani.packages.${system};
           config' = import ./config;
           nvim =
             (nvf.lib.neovimConfiguration {
               inherit pkgs;
               modules = [
                 {
-                  _module.args = {
-                    inherit nurPkgs;
-                  };
+                  _module.args.nurPkgs = inputs.nur-yadokani.packages.${system};
                 }
                 config'
               ];

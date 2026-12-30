@@ -24,9 +24,14 @@
 
     theme = {
       enable = true;
-      name = "catppuccin";
-      style = "macchiato";
-      transparent = true;
+      default = "catppuccin";
+      themes.catppuccin = {
+        enable = true;
+        setupOpts = {
+          flavour = "macchiato";
+          transparent = true;
+        };
+      };
     };
 
     globals = {
